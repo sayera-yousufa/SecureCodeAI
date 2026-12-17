@@ -1,0 +1,74 @@
+SECURECODEAI 2.1
+================
+
+1. Stop the old server with Ctrl+C. Extract the ZIP to a fresh folder.
+2. Double-click start_windows.bat. Use Python 3.12.
+3. Open http://127.0.0.1:8000 if the browser does not open.
+   Keep the command window open. The first setup needs internet access.
+
+CONNECT YOUR TOOLS ONCE
+
+Open System status > Check connections.
+
+Ollama
+  Start Ollama. Select an installed model, then choose Use this model.
+  SecureCodeAI saves the choice immediately. No restart is needed.
+  If the model list is empty, use Ollama to download a model first.
+  In a terminal, ollama list shows which models you have installed.
+
+Docker
+  Start Docker Desktop and wait for the Linux engine to be ready.
+  In System status, choose Set up runtime checks. Wait for completion.
+  This downloads and prepares the project's test environment once.
+  Keep Docker running when you want runtime verification.
+
+JAVASCRIPT REVIEW LAB
+
+Build the new 2-js image once even if you used the older Python image.
+Open Workbench > Try a sample project > JavaScript review lab.
+Choose a fresh sample so you get the new checks. Keep the defaults.
+Scan code > Local fix > Fix & check > Review fix.
+Expect 3 warnings to clear. Read the five checks and the code before applying.
+To try Ollama, start another fresh sample and select AI fix instead.
+
+TRY THE DEMO
+
+Choose Start page > Run guided demo.
+Read the code difference and the five checks on Review fix.
+After review, apply the edit and download the updated project.
+
+YOUR OWN PROJECT
+
+Import a ZIP or paste code > Scan code > Fix & check > Review fix.
+You can also begin with Generate with AI.
+
+A test checks what a feature does. Docker runs those tests in an isolated,
+temporary environment. The same checks run before and after the correction.
+
+Test details explains the checks. You can skip its Advanced section during
+the demo. Use it to inspect test code or add tests for your own application.
+
+  VERIFIED   The required checks passed for the tested change.
+  PARTIAL    Some evidence is missing. Read the reason.
+  FAILED     A check detected a problem. Approval is blocked.
+
+If Docker was unavailable, set it up, then choose Check again on the proposal.
+A custom project may still need suitable behavior tests or dependencies.
+
+BAXBENCH EXPERIMENTS
+
+Research > BaxBench contains the tasks and checks for new experiments.
+Prepare its separate benchmark environment once, choose a task and model,
+then start a run. Try one task and one model first. No additional project ZIP
+is needed. Results are produced by the experiments you run.
+
+Research > Compare models also offers 12 practice cases and a local baseline.
+
+MORE HELP
+
+Read HOW_TO_USE.md for a simple walkthrough and README.md for configuration.
+The code's third-party notices are included with the relevant components.
+For macOS or Linux, start with bash start.sh.
+If upgrading, keep your previous folder until you have checked the new one.
+You can copy your backed-up data folder and .env before starting. Do not copy
+an old virtual environment. Recheck older proposals with the current validator.

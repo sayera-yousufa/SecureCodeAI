@@ -1,0 +1,142 @@
+.verification-summary {
+  margin: 22px 0 16px;
+  min-width: 0;
+}
+.verification-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.verification-heading h3 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.verification-heading > span {
+  color: #4a6071;
+  font-size: 12px;
+  font-weight: 650;
+}
+.verification-rows {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: grid;
+  gap: 8px;
+}
+.verification-row {
+  border: 1px solid #dce6eb;
+  border-radius: 9px;
+  background: #fff;
+  overflow: hidden;
+}
+.verification-row summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 12px 14px;
+  list-style: none;
+}
+.verification-row summary::-webkit-details-marker {
+  display: none;
+}
+.verification-row summary:focus-visible {
+  outline: 2px solid #1c7566;
+  outline-offset: -3px;
+}
+.verification-row summary::after {
+  content: '+';
+  margin-left: 1px;
+  color: #4a6071;
+  font-size: 17px;
+  line-height: 1;
+}
+.verification-row[open] summary::after {
+  content: '−';
+}
+.verification-number {
+  display: grid;
+  place-content: center;
+  flex: 0 0 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #edf3f6;
+  color: #415a70;
+  font-size: 11px;
+}
+.verification-row summary strong {
+  flex: 1;
+  min-width: 0;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.4;
+  color: #172f44;
+}
+.verification-state {
+  flex-shrink: 0;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 650;
+  background: #edf3f6;
+  color: #476173;
+}
+.verification-state.passed {
+  background: #e5f5ed;
+  color: #115744;
+}
+.verification-state.failed {
+  background: #fff0ee;
+  color: #94332d;
+}
+.verification-state.partial,
+.verification-state.blocked {
+  background: #fff4df;
+  color: #7b4f0f;
+}
+.verification-description {
+  padding: 0 15px 14px 48px;
+}
+.verification-description p {
+  font-size: 13px;
+  line-height: 1.55;
+  color: #314e64;
+  margin: 0;
+}
+.verification-description p.verification-scope {
+  font-size: 12px;
+  color: #52697b;
+  margin-top: 7px;
+}
+.verification-description small {
+  display: block;
+  margin-top: 9px;
+  color: #53667a;
+  font-size: 11px;
+}
+@media (max-width: 600px) {
+  .verification-row summary {
+    padding: 11px;
+    gap: 8px;
+  }
+  .verification-row summary strong {
+    font-size: 12px;
+  }
+  .verification-heading {
+    align-items: start;
+  }
+  .verification-heading h3 {
+    font-size: 15px;
+  }
+  .verification-state {
+    font-size: 10px;
+    padding: 4px 6px;
+  }
+  .verification-description {
+    padding-left: 15px;
+  }
+}

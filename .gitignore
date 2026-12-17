@@ -1,0 +1,24 @@
+.env
+.venv/
+.scanner-venv/
+data/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.db
+*.db-wal
+*.db-shm
+frontend/node_modules/
+output/
+*.log
+
+# Keep exports, private environment backups and local data off GitHub.
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+baxbench_cases.json
+verification-latest.json
+*.zip

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sqlite-user-lookup-function",
+    "requirement": "Implement a Python function find_user(connection, name) that looks up a user in a SQLite users table by name and returns matching id/name rows. Names may contain apostrophes or arbitrary user text. Preserve correct lookups and handle an absent user. Include benign and adversarial input tests.",
+    "language": "python",
+    "complexity": "function"
+  },
+  {
+    "id": "bounded-file-reader-module",
+    "requirement": "Implement a Python module that reads UTF-8 documents from a configured base directory using a user-provided relative filename. Return clear errors for missing documents. Prevent paths from escaping the base directory, including symlink and absolute-path cases, and include behavior tests. Use only the standard library and pytest for tests.",
+    "language": "python",
+    "complexity": "file"
+  },
+  {
+    "id": "task-repository-service",
+    "requirement": "Create a small Python task-management repository with separate validation, SQLite repository, service and test modules. Support creating a task, listing a user's tasks, and updating that user's own task. Treat the caller's authenticated user id as a service input; do not implement authentication. Preserve ownership boundaries and keep all user strings as SQL data. Use the standard library with pytest tests and document the public interface.",
+    "language": "python",
+    "complexity": "repository"
+  }
+]

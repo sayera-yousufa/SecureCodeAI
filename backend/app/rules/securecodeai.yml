@@ -1,0 +1,61 @@
+rules:
+  - id: python-dangerous-eval
+    languages: [python]
+    severity: ERROR
+    message: Runtime evaluation can execute untrusted input. Use a typed parser or an allowlisted operation.
+    metadata:
+      cwe: CWE-95
+      title: Dynamic code evaluation
+    pattern-either:
+      - pattern: eval(...)
+      - pattern: exec(...)
+  - id: python-shell-true
+    languages: [python]
+    severity: ERROR
+    message: Shell mode interprets metacharacters. Pass an argument list with shell=False and validate arguments.
+    metadata:
+      cwe: CWE-78
+      title: Shell command execution
+    pattern-either:
+      - pattern: subprocess.run(..., shell=True, ...)
+      - pattern: subprocess.call(..., shell=True, ...)
+      - pattern: subprocess.Popen(..., shell=True, ...)
+  - id: python-disabled-tls
+    languages: [python]
+    severity: WARNING
+    message: TLS certificate verification is disabled.
+    metadata:
+      cwe: CWE-295
+      title: Disabled TLS verification
+    pattern-either:
+      - pattern: requests.get(..., verify=False, ...)
+      - pattern: requests.post(..., verify=False, ...)
+      - pattern: requests.request(..., verify=False, ...)
+  - id: python-unsafe-yaml
+    languages: [python]
+    severity: ERROR
+    message: Unsafe YAML loaders can instantiate arbitrary Python objects. Use safe_load.
+    metadata:
+      cwe: CWE-502
+      title: Unsafe YAML deserialization
+    pattern-either:
+      - pattern: yaml.load($X, Loader=yaml.Loader)
+      - pattern: yaml.load($X, Loader=yaml.UnsafeLoader)
+  - id: javascript-dangerous-eval
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: Dynamic evaluation may execute attacker controlled JavaScript.
+    metadata:
+      cwe: CWE-95
+      title: JavaScript dynamic evaluation
+    pattern-either:
+      - pattern: eval(...)
+      - pattern: new Function(...)
+  - id: javascript-innerhtml
+    languages: [javascript, typescript]
+    severity: WARNING
+    message: innerHTML is an HTML injection sink. Use textContent for plain text or vetted HTML sanitization.
+    metadata:
+      cwe: CWE-79
+      title: HTML injection sink
+    pattern: $EL.innerHTML = $VALUE

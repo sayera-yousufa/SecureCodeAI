@@ -1,0 +1,10 @@
+.env
+.venv
+.scanner-venv
+data
+__pycache__
+.pytest_cache
+frontend/node_modules
+backend/tests
+*.zip
+.git

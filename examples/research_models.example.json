@@ -1,0 +1,10 @@
+[
+  {
+    "provider": "gemini",
+    "model": "REPLACE_WITH_YOUR_AVAILABLE_GEMINI_MODEL_ID"
+  },
+  {
+    "provider": "openai",
+    "model": "REPLACE_WITH_YOUR_AVAILABLE_OPENAI_MODEL_ID"
+  }
+]

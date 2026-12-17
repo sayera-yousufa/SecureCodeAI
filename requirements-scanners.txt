@@ -1,0 +1,3 @@
+# Optional; install after requirements.txt. Semgrep platform support varies.
+semgrep==1.187.0
+pip-audit==2.10.1

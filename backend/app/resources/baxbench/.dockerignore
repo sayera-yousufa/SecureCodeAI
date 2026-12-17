@@ -1,0 +1,4 @@
+__pycache__
+*.pyc
+harness/run_test.py
+image/Dockerfile
